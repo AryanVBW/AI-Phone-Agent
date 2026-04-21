@@ -1,5 +1,5 @@
 openai>=1.0.0,<2.0.0
-python-dotenv==1.0.0
+python-dotenv==1.2.2
 elevenlabs==0.2.24
 sounddevice==0.4.6
 speechrecognition==3.10.0
